@@ -1,0 +1,29 @@
+{{/* Callout / Alert Box */}}
+{{ $type := .Get "type" | default "note" }}
+{{ $title := .Get "title" }}
+{{ $icon := "" }}
+{{ $class := printf "callout callout-%s" $type }}
+
+{{ if eq $type "note" }}      {{ $icon = "ℹ️" }}
+{{ else if eq $type "tip" }}  {{ $icon = "💡" }}
+{{ else if eq $type "warn" }} {{ $icon = "⚠️" }}
+{{ else if eq $type "danger" }} {{ $icon = "🚨" }}
+{{ else }}                     {{ $icon = "📝" }}
+{{ end }}
+
+<div class="{{ $class }}">
+  <div class="callout-header">
+    <span class="callout-icon">{{ $icon }}</span>
+    {{ if $title }}<span class="callout-title">{{ $title | markdownify }}</span>{{ end }}
+  </div>
+  <div class="callout-content">{{ .Inner | markdownify }}</div>
+</div>
+
+{{/*
+Usage:
+{{ < callout type="tip" title="Tips" > }}
+Gunakan `hugo server --buildDrafts` untuk preview draft.
+{{ < /callout > }}
+
+Types: note, tip, warn, danger
+*/}}

@@ -1,0 +1,33 @@
+{{/* Specification Table */}}
+{{ $headers := .Get "headers" | default "Parameter|Nilai|Catatan" }}
+{{ $rows := .Inner }}
+
+<table class="spec-table">
+  <thead>
+    <tr>
+      {{ range split $headers "|" }}
+        <th>{{ . | markdownify }}</th>
+      {{ end }}
+    </tr>
+  </thead>
+  <tbody>
+    {{ range split $rows "\n" }}
+      {{ if gt (len .) 0 }}
+        <tr>
+          {{ range split . "|" }}
+            <td>{{ . | markdownify }}</td>
+          {{ end }}
+        </tr>
+      {{ end }}
+    {{ end }}
+  </tbody>
+</table>
+
+{{/*
+Usage:
+{{ < spec-table headers="Parameter|Nilai|Catatan" > }}
+depth_raw | Kedalaman baca transducer (m) | Positif ke bawah
+depth_reduced | Kedalaman terkoreksi ke datum (m) | Positif ke bawah
+elevation | Elevasi dasar perairan (m) | Positif ke atas = -depth_reduced
+{{ < /spec-table > }}
+*/}}

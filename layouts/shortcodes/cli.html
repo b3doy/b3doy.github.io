@@ -1,0 +1,31 @@
+{{/* CLI Command Block */}}
+<div class="cli-block">
+  <div class="cli-header">{{ .Get "prompt" | default "$" }}</div>
+  <pre><code>{{ .Inner | safeHTML }}</code></pre>
+</div>
+
+{{/* CSS for CLI block - add to custom CSS */}}
+{{/*
+.cli-block {
+  background: #1e1e1e;
+  border-radius: 6px;
+  overflow: hidden;
+  margin: 1rem 0;
+  font-family: 'Fira Code', 'Monaco', monospace;
+}
+.cli-header {
+  background: #2d2d2d;
+  padding: 0.5rem 1rem;
+  border-bottom: 1px solid #3d3d3d;
+  font-size: 0.85rem;
+  color: #888;
+}
+.cli-block pre {
+  margin: 0;
+  padding: 1rem;
+  overflow-x: auto;
+}
+.cli-block code {
+  color: #d4d4d4;
+}
+*/}}

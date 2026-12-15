@@ -1,0 +1,137 @@
+baseURL = 'https://utis.dev/'
+title = 'Utis Sutisna — Technical Notes'
+theme = 'PaperMod'
+
+defaultContentLanguage = 'id'
+locale = 'id'
+hasCJKLanguage = true
+enableRobotsTXT = true
+buildDrafts = false
+buildFuture = false
+buildExpired = false
+
+# Output formats
+[outputs]
+  home = ['HTML', 'RSS', 'JSON']
+  page = ['HTML', 'RSS']
+
+# Taxonomies
+[taxonomies]
+  category = 'categories'
+  tag = 'tags'
+  series = 'series'
+
+# Markup
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.highlight]
+    codeFences = true
+    guessSyntax = true
+    lineNos = true
+    lineNumbersInTable = true
+    noClasses = false
+    style = 'github'
+  [markup.tableOfContents]
+    endLevel = 3
+    ordered = false
+    startLevel = 2
+  [markup.goldmark.extensions]
+    definitionList = true
+    footnote = true
+    linkify = true
+    strikethrough = true
+    table = true
+    taskList = true
+    typographer = true
+
+# Image processing
+[imaging]
+  resampleFilter = 'CatmullRom'
+  quality = 85
+  anchor = 'smart'
+
+# Sitemap
+[sitemap]
+  changefreq = 'weekly'
+  priority = 0.5
+  filename = 'sitemap.xml'
+
+# Menu
+[menu]
+  [[menu.main]]
+    identifier = 'posts'
+    name = 'Tulisan'
+    url = '/posts/'
+    weight = 10
+  [[menu.main]]
+    identifier = 'projects'
+    name = 'Proyek'
+    url = '/projects/'
+    weight = 20
+  [[menu.main]]
+    identifier = 'categories'
+    name = 'Kategori'
+    url = '/categories/'
+    weight = 30
+  [[menu.main]]
+    identifier = 'tags'
+    name = 'Tag'
+    url = '/tags/'
+    weight = 40
+  [[menu.main]]
+    identifier = 'about'
+    name = 'Tentang'
+    url = '/about/'
+    weight = 50
+
+# PaperMod config
+[params]
+  # Basic
+  env = 'production'
+  description = 'Catatan teknis: geoteknik, batimetri, andal lalin, arsitektur, otomatisasi Python, BIM/CAD'
+  author = 'Utis Sutisna'
+  defaultTheme = 'auto'
+  disableThemeToggle = false
+  ShowReadingTime = true
+  ShowShareButtons = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowWordCount = true
+  ShowRssButtonInSectionTermList = true
+  ShowAllPagesInArchive = true
+  ShowPageNums = true
+  ShowToc = true
+  TocOpen = false
+  HideSummary = false
+  SummaryLength = 30
+
+  # Home page - disable homeInfoParams for now
+  # homeInfoParams = []
+  socialIcons = [
+    { name = "github", url = "https://github.com/utis-sutisna" },
+    { name = "linkedin", url = "https://linkedin.com/in/utis-sutisna" },
+    { name = "email", url = "mailto:utis@utis.dev" },
+  ]
+
+  # Profile
+  profileMode = { enabled = false }
+
+  # Assets
+  assets = { disableHLJS = true }
+
+  # Cover
+  cover = { hidden = false, hiddenInList = false, hiddenInSingle = false, responsiveImages = true, linkFullImages = true }
+
+  # Label
+  label = { text = "Utis Sutisna", icon = "favicon.ico", iconHeight = 18 }
+
+  # Search
+  fuseOpts = { isCaseSensitive = false, shouldSort = true, location = 0, distance = 1000, threshold = 0.4, minMatchCharLength = 0, keys = ["title", "permalink", "summary", "content"] }
+
+# Custom params for shortcodes
+[params.custom]
+  authorName = "Utis Sutisna"
+  userName = "Sir Bedoy"
