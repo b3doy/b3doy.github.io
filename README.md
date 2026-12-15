@@ -1,4 +1,192 @@
-﻿# Repo Hugo lokal
+﻿# Utis Sutisna — Technical Notes (Hugo Blog)
 
-Folder ini hanya placeholder. Letakkan atau clone repo Hugo lokal di sini, atau berikan path repo lain ke `scripts/publish-hugo.ps1 -RepoPath <path>`.
-Skrip publikasi memvalidasi repo dan build sebelum menawarkan operasi git. Periksa status dan diff sebelum menyetujui.
+**Live:** https://utis-sutisna.github.io/technical-notes/ (update after deploy)
+
+## 🚀 Quick Start
+
+### Prerequisites
+- **Hugo Extended** v0.170+ (`choco install hugo-extended` or `brew install hugo`)
+- **Git** 
+- **Node.js** (optional, for npm packages)
+- **Pandoc** (for EPUB conversion: `choco install pandoc`)
+
+### Local Development
+```powershell
+# Clone with submodule (theme)
+git clone --recurse-submodules https://github.com/utis-sutisna/technical-notes.git
+cd technical-notes
+
+# Or if already cloned:
+git submodule update --init --recursive
+
+# Start dev server (includes drafts)
+hugo server --buildDrafts --bind 0.0.0.0 --port 1313
+
+# Open http://localhost:1313/
+```
+
+### Create New Post
+```powershell
+# Blog post
+hugo new content posts/my-new-post.md
+
+# Project page
+hugo new content projects/my-project.md
+```
+
+---
+
+## 📦 Deploy to GitHub Pages (Free, Automatic)
+
+### 1. Create GitHub Repository
+- Go to GitHub → New Repository
+- Name: `technical-notes` (or your choice)
+- Public or Private (Pages works with both)
+- **Don't** initialize with README/License/gitignore
+
+### 2. Push Local Repo
+```powershell
+cd "C:\Users\USER\Documents\paseo-ops\blog-hugo"
+git remote add origin https://github.com/utis-sutisna/technical-notes.git
+git branch -M main
+git push -u origin main
+```
+
+### 3. Enable GitHub Pages
+1. Go to repo **Settings** → **Pages** (left sidebar)
+2. **Source**: "GitHub Actions" (not "Deploy from branch")
+3. Save
+
+### 4. Update `hugo.toml` baseURL
+Edit `hugo.toml`:
+```toml
+baseURL = 'https://utis-sutisna.github.io/technical-notes/'
+```
+Commit & push → GitHub Action builds & deploys automatically.
+
+### 5. Custom Domain (Optional)
+- Add `CNAME` file to `static/` with your domain
+- Configure DNS: `CNAME` → `utis-sutisna.github.io`
+- Enable "Enforce HTTPS" in Pages settings
+
+---
+
+## 📚 EPUB Auto-Conversion
+
+Drop `.epub` files into `content/epub-input/` → auto-converts to Hugo posts.
+
+### Requirements
+```powershell
+choco install pandoc
+```
+
+### Usage
+```powershell
+# Watch mode (run in background)
+.\scripts\epub-to-hugo.ps1 -Watch
+
+# Convert all existing EPUBs
+.\scripts\epub-to-hugo.ps1 -ConvertAll
+
+# Convert single file
+.\scripts\epub-to-hugo.ps1 -Convert "content/epub-input/my-book.epub"
+```
+
+### What Happens
+1. EPUB → Markdown via pandoc
+2. Images extracted to `static/images/posts/<slug>/`
+3. Post created at `content/posts/<slug>.md` with front matter
+4. Original EPUB moved to `content/epub-input/processed/`
+5. Post is **draft: true** — review before publishing
+
+---
+
+## 🎨 Theme: PaperMod
+
+- Repository: https://github.com/adityatelange/hugo-PaperMod
+- Features: Dark mode, Search, RSS, Multilingual, SEO, Social cards
+- Config: `hugo.toml` → `[params]` section
+
+### Custom Shortcodes
+| Shortcode | Usage |
+|-----------|-------|
+| `cli` | Command blocks: `{{< cli prompt="$" >}}command{{< /cli >}}` |
+| `spec-table` | Spec tables: `{{< spec-table headers="Param|Value" >}}...{{< /spec-table >}}` |
+| `callout` | Alert boxes: `{{< callout type="tip" title="Tip" >}}Content{{< /callout >}}` |
+
+---
+
+## 📁 Structure
+```
+blog-hugo/
+├── .github/workflows/hugo.yml    # GitHub Actions deploy
+├── archetypes/                   # Post templates
+├── assets/                       # Custom CSS/JS (if any)
+├── content/
+│   ├── epub-input/               # Drop EPUBs here
+│   ├── epub-input/processed/     # Processed EPUBs
+│   ├── posts/                    # Blog posts
+│   ├── projects/                 # Project pages
+│   └── about.md                  # About page
+├── layouts/shortcodes/           # Custom shortcodes
+├── scripts/epub-to-hugo.ps1      # EPUB converter
+├── static/                       # Static assets
+│   ├── images/
+│   └── files/
+├── themes/PaperMod/              # Submodule
+├── hugo.toml                     # Config
+└── .gitignore
+```
+
+---
+
+## 🔧 Useful Commands
+```powershell
+# Build production (to public/)
+hugo --minify --gc
+
+# Build including drafts
+hugo --buildDrafts --minify
+
+# Check broken links
+hugo --minify && npx linkinator public/ --skip "mailto:"
+
+# Update theme submodule
+git submodule update --remote themes/PaperMod
+```
+
+---
+
+## 📝 Content Guidelines
+
+### Front Matter (Posts)
+```yaml
+---
+title: "Post Title"
+date: 2026-12-15T10:00:00+07:00
+draft: false
+categories: ["Geoteknik", "Python"]
+tags: ["SPT", "soilproc", "pipeline"]
+series: ["SoilProc Development"]
+summary: "One-sentence summary for SEO/social cards."
+cover:
+  image: "images/posts/slug/cover.png"
+  alt: "Cover description"
+  relative: true
+---
+```
+
+### Images
+- Place in `static/images/posts/<slug>/`
+- Reference in Markdown: `![Alt](/images/posts/slug/image.png)`
+- Cover image: `cover.image: "images/posts/slug/cover.png"`
+
+---
+
+## 📄 License
+Content: CC BY-NC-SA 4.0  
+Code/Tools: MIT (separate repos)
+
+---
+
+*Built with Hugo + PaperMod • Deployed via GitHub Actions*

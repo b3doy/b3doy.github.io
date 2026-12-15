@@ -1,4 +1,4 @@
-baseURL = 'https://utis.dev/'
+baseURL = 'https://<USERNAME>.github.io/<REPO_NAME>/'
 title = 'Utis Sutisna — Technical Notes'
 theme = 'PaperMod'
 
@@ -49,7 +49,7 @@ buildExpired = false
 # Image processing
 [imaging]
   resampleFilter = 'CatmullRom'
-  quality = 85
+  # quality = 85  # deprecated, set per format if needed
   anchor = 'smart'
 
 # Sitemap
