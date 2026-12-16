@@ -1,0 +1,42 @@
+:root {
+  --page-center: #f4f0e7;
+  --page-gutter: #ffffff;
+}
+
+:root[data-theme="dark"] {
+  --page-center: #202a35;
+  --page-gutter: #111922;
+}
+
+body {
+  position: relative;
+  isolation: isolate;
+  background: var(--page-gutter);
+}
+
+body.list,
+:root[data-theme="dark"] body.list {
+  background: var(--page-gutter);
+}
+
+body::before {
+  position: fixed;
+  z-index: -1;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: min(calc(100% - 32px), 1200px);
+  border-right: 1px solid rgba(31, 51, 65, 0.08);
+  border-left: 1px solid rgba(31, 51, 65, 0.08);
+  background: var(--page-center);
+  content: "";
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+@media (max-width: 640px) {
+  body::before {
+    width: 100%;
+    border: 0;
+  }
+}
