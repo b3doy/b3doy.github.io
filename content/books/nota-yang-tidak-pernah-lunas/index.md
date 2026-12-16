@@ -1,9 +1,10 @@
 ---
 title: Nota yang Tidak Pernah Lunas
 author: Bedoy
-date: 2026-12-16T10:01:32+0700
+date: 2026-12-16T11:46:53+0700
 draft: false
 generated_by: site_publisher
+source_fingerprint: 8faf9b918c1f056a7268a33dac173ded4a9aa9ef7df8ad1455b7dfad0d97e047
 summary: Di antara angka-angka kecil yang dicoret pensil dan derai hujan di atap seng,
   tersimpan bukti bahwa orang-orang di Gang Kembang pernah ada. Ketika surat penggusuran
   datang menjelang malam dan warung bersiap kehilangan pintunya, selembar buku utang
@@ -16,7 +17,12 @@ cover:
   alt: Nota yang Tidak Pernah Lunas
 ---
 
+{{< book-content >}}
 Di antara angka-angka kecil yang dicoret pensil dan derai hujan di atap seng, tersimpan bukti bahwa orang-orang di Gang Kembang pernah ada. Ketika surat penggusuran datang menjelang malam dan warung bersiap kehilangan pintunya, selembar buku utang berubah menjadi saksi terakhir dari kehidupan yang tak pernah benar-benar lunas.
+
+## Hak Cipta
+
+Hak cipta © 2026 Bedoy\. Seluruh hak cipta dilindungi\. Dilarang menyalin, memperbanyak, atau mendistribusikan karya ini tanpa izin tertulis dari pemegang hak cipta\.
 
 ## Baca online
 
@@ -30,19 +36,9 @@ Bedoy
 
 Nota yang Tidak Pernah Lunas
 
-Nota yang Tidak Pernah Lunas
-
 Title Page
 
 Table of Contents
-
-
-
-### Nota yang Tidak Pernah Lunas
-
-Nota yang Tidak Pernah Lunas
-
-eSingle Prosa oleh bedoy
 
 
 
@@ -130,10 +126,4 @@ Pak Jaya mematikan lampu\.
 
 Di luar, Bu Ratih menunggu\. Ia tidak mengulurkan tangan\. Ia hanya berdiri cukup dekat untuk berjalan bersamanya\.
 
-Nota yang idak Pernah Lunas
-
-Sebuah Seri Naskah Lepas oleh Bedoy
-
-Terima kasih telah melangkah hingga baris terakhir naskah ini\.
-
-Setiap kata disusun untuk merekam jejak kehilangan, keresahan, pahitnya kekalahan dan sudut-sudut gelap yang kerap kita lewati tanpa bersuara\. Jika narasi ini meninggalkan bekas dalam ingatanmu, perjalanan belum sepenuhnya usai\.
+{{< /book-content >}}
