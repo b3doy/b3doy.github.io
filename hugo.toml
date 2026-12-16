@@ -1,5 +1,5 @@
 baseURL = 'https://b3doy.github.io/'
-title = 'b3doy — Catatan Teknis'
+title = 'b3doy — Cerita & Aplikasi'
 theme = 'PaperMod'
 
 defaultContentLanguage = 'id'
@@ -90,7 +90,7 @@ buildExpired = false
 [params]
   # Basic
   env = 'production'
-  description = 'Catatan teknis: geoteknik, batimetri, andal lalin, arsitektur, otomatisasi Python, BIM/CAD'
+  description = 'Cerpen, novel, dan aplikasi digital karya Sir Bedoy.'
   author = 'b3doy'
   defaultTheme = 'auto'
   disableThemeToggle = false

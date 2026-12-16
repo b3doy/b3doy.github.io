@@ -1,7 +1,7 @@
 ---
-title: "Buku"
-description: "Kumpulan cerpen dan novel."
+title: "Cerita"
+description: "Cerpen dan novel karya Sir Bedoy."
 ---
 
-Selamat datang di katalog buku. Pilih buku untuk membaca langsung atau
-melihat cuplikan sebelum membeli.
+Kumpulan cerpen dan novel. Cerita gratis dapat dibaca langsung; cerita berbayar
+akan menampilkan cuplikan sampai layanan pembayaran dan pengiriman privat siap.

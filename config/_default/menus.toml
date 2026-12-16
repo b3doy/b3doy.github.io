@@ -1,38 +1,19 @@
 # Hugo reads this dedicated menu file in place of the menu table in hugo.toml.
-# Keep the existing navigation entries here and add the book catalog link.
-
-[[main]]
-identifier = 'posts'
-name = 'Tulisan'
-url = '/posts/'
-weight = 10
 
 [[main]]
 identifier = 'books'
-name = 'Buku'
+name = 'Cerita'
 url = '/books/'
-weight = 15
+weight = 10
 
 [[main]]
-identifier = 'projects'
-name = 'Proyek'
-url = '/projects/'
+identifier = 'apps'
+name = 'Aplikasi'
+url = '/apps/'
 weight = 20
-
-[[main]]
-identifier = 'categories'
-name = 'Kategori'
-url = '/categories/'
-weight = 30
-
-[[main]]
-identifier = 'tags'
-name = 'Tag'
-url = '/tags/'
-weight = 40
 
 [[main]]
 identifier = 'about'
 name = 'Tentang'
 url = '/about/'
-weight = 50
+weight = 30

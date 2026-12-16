@@ -1,0 +1,61 @@
+{{- define "main" }}
+{{- $books := where site.RegularPages "Section" "books" }}
+{{- $apps := where site.RegularPages "Section" "apps" }}
+
+<section class="home-hero">
+  <p class="home-eyebrow">RUANG KARYA B3DOY</p>
+  <h1>Cerita untuk dibaca.<br>Aplikasi untuk dipakai.</h1>
+  <p class="home-intro">
+    Kumpulan cerpen, novel, dan aplikasi digital karya Sir Bedoy.
+    Temukan cerita baru atau unduh aplikasi yang kamu butuhkan.
+  </p>
+  <div class="home-actions">
+    <a class="home-button home-button-primary" href="{{ "/books/" | relURL }}">Jelajahi cerita</a>
+    <a class="home-button home-button-secondary" href="{{ "/apps/" | relURL }}">Lihat aplikasi</a>
+  </div>
+</section>
+
+<section class="home-section" aria-labelledby="stories-heading">
+  <div class="home-section-heading">
+    <div>
+      <p class="home-eyebrow">KARYA TULIS</p>
+      <h2 id="stories-heading">Cerita terbaru</h2>
+    </div>
+    <a class="home-more" href="{{ "/books/" | relURL }}">Semua cerita <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="home-grid">
+    {{- range first 3 (sort $books "Date" "desc") }}
+    <article class="home-card">
+      <p class="home-card-kicker">CERITA</p>
+      <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+      <p>{{ .Description | default .Summary | plainify | htmlUnescape | truncate 150 }}</p>
+      <a class="home-card-link" href="{{ .RelPermalink }}">Baca cerita <span aria-hidden="true">→</span></a>
+    </article>
+    {{- else }}
+    <p class="home-empty">Cerita pertama sedang disiapkan. Karya yang sudah terbit akan muncul di sini.</p>
+    {{- end }}
+  </div>
+</section>
+
+<section class="home-section" aria-labelledby="apps-heading">
+  <div class="home-section-heading">
+    <div>
+      <p class="home-eyebrow">KARYA DIGITAL</p>
+      <h2 id="apps-heading">Aplikasi</h2>
+    </div>
+    <a class="home-more" href="{{ "/apps/" | relURL }}">Semua aplikasi <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="home-grid">
+    {{- range first 3 (sort $apps "Date" "desc") }}
+    <article class="home-card">
+      <p class="home-card-kicker">{{ .Params.platform | default "APLIKASI" }}</p>
+      <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+      <p>{{ .Description | default .Summary | plainify | htmlUnescape | truncate 150 }}</p>
+      <a class="home-card-link" href="{{ .RelPermalink }}">Detail & unduh <span aria-hidden="true">→</span></a>
+    </article>
+    {{- else }}
+    <p class="home-empty">Aplikasi yang siap diunduh akan ditampilkan di sini.</p>
+    {{- end }}
+  </div>
+</section>
+{{- end }}

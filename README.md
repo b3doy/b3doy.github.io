@@ -1,4 +1,4 @@
-﻿# b3doy — Catatan Teknis
+﻿# b3doy — Cerita & Aplikasi
 
 **Live:** https://b3doy.github.io/
 
@@ -95,16 +95,18 @@ choco install pandoc
 
 ---
 
-## DOCX/PDF book preparation
+## Automatic stories and app publishing
 
-The local preparation tool and instructions are in the parent project:
-`..\tools\book_publisher.py` and `..\docs\ebook-publishing-design.txt`.
-It creates free book pages/EPUBs locally. Paid full EPUB files remain outside
-this Hugo repository and paid preview pages stay drafts until checkout and
-private delivery are configured. The tool does not push or deploy changes.
-The book catalog is linked from the main navigation. Its menu is maintained
-in `config/_default/menus.toml`, which replaces the menu table in `hugo.toml`;
-keep existing navigation entries in that file when editing it.
+Save manuscripts in `..\naskah-siap-terbit\` and `.exe`/`.apk` files in
+`..\aplikasi-siap-terbit\`, each with the matching `.yaml` metadata file.
+When the Windows task **Paseo Website Publisher** is running, it converts
+and publishes the ready files automatically. App binaries are public GitHub
+Release assets; free ebooks are public downloads. Paid ebooks remain drafts
+until payment and private delivery are configured.
+
+See the parent project's `README.md` and the `README.txt` files in both
+drop folders for exact metadata formats and setup instructions. The site
+navigation is maintained in `config/_default/menus.toml`.
 
 ---
 
