@@ -85,12 +85,6 @@ buildExpired = false
     name = 'Tentang'
     url = '/about/'
     weight = 50
-  [[menu.main]]
-    identifier = 'contact'
-    name = 'Kontak'
-    url = '/contact/'
-    weight = 60
-
 # PaperMod config
 [params]
   # Basic

@@ -17,3 +17,9 @@ identifier = 'about'
 name = 'Tentang'
 url = '/about/'
 weight = 30
+
+[[main]]
+identifier = 'contact'
+name = 'Kontak'
+url = '/contact/'
+weight = 40
