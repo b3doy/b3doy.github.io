@@ -90,7 +90,7 @@ buildExpired = false
 [params]
   # Basic
   env = 'production'
-  description = 'Cerpen, novel, dan aplikasi digital karya Sir Bedoy.'
+  description = 'Cerpen, novel, dan aplikasi digital karya Bedoy.'
   author = 'b3doy'
   defaultTheme = 'auto'
   disableThemeToggle = false
@@ -132,4 +132,4 @@ buildExpired = false
 # Custom params for shortcodes
 [params.custom]
   authorName = "b3doy"
-  userName = "Sir Bedoy"
+  userName = "Bedoy"
