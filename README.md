@@ -108,6 +108,9 @@ selection and copy actions are disabled on story content, but this is not DRM
 and cannot prevent screenshots or copying through developer tools. Paid books
 remain drafts until payment and private delivery are configured.
 
+The About page is editable at `content/about.md`. The book/app publisher does
+not overwrite that file; commit and push changes to publish your own text.
+
 See the parent project's `README.md` and the `README.txt` files in both
 drop folders for exact metadata formats and setup instructions. The site
 navigation is maintained in `config/_default/menus.toml`.

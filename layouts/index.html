@@ -1,17 +1,52 @@
 {{- define "main" }}
 {{- $books := where site.RegularPages "Section" "books" }}
 {{- $apps := where site.RegularPages "Section" "apps" }}
+{{- $orderedBooks := sort $books "Date" "desc" }}
 
 <section class="home-hero">
-  <p class="home-eyebrow">RUANG KARYA BEDOY</p>
-  <h1>Cerita untuk dibaca.<br>Aplikasi untuk dipakai.</h1>
-  <p class="home-intro">
-    Kumpulan cerpen, novel, dan aplikasi digital karya Bedoy.
-    Temukan cerita baru atau unduh aplikasi yang kamu butuhkan.
-  </p>
-  <div class="home-actions">
-    <a class="home-button home-button-primary" href="{{ "/books/" | relURL }}">Jelajahi cerita</a>
-    <a class="home-button home-button-secondary" href="{{ "/apps/" | relURL }}">Lihat aplikasi</a>
+  <div class="home-hero-copy">
+    <p class="home-eyebrow">RUANG KARYA BEDOY <span aria-hidden="true">✦</span></p>
+    <h1>Cerita untuk dibaca.<br><span>Aplikasi untuk dipakai.</span></h1>
+    <p class="home-intro">
+      Kumpulan cerpen, novel, dan aplikasi digital karya Bedoy.
+      Temukan cerita baru atau unduh aplikasi yang kamu butuhkan.
+    </p>
+    <div class="home-actions">
+      <a class="home-button home-button-primary" href="{{ "/books/" | relURL }}">Jelajahi cerita <span aria-hidden="true">→</span></a>
+      <a class="home-button home-button-secondary" href="{{ "/apps/" | relURL }}">Lihat aplikasi</a>
+    </div>
+    <div class="home-metrics" aria-label="Jumlah karya">
+      <span><strong>{{ len $books }}</strong> cerita</span>
+      <span><strong>{{ len $apps }}</strong> aplikasi</span>
+    </div>
+  </div>
+  <div class="home-hero-visual" aria-label="Sorotan cerita terbaru">
+    {{- if gt (len $orderedBooks) 0 }}
+      {{- with index $orderedBooks 0 }}
+        {{- $book := . }}
+        <a class="home-feature" href="{{ $book.RelPermalink }}">
+          {{- with $book.Resources.GetMatch $book.Params.cover.image }}
+          <img src="{{ .RelPermalink }}" alt="{{ $book.Params.cover.alt | default $book.Title }}">
+          {{- else }}
+          <div class="home-feature-fallback" aria-hidden="true">
+            <span>RUANG KARYA</span>
+            <strong>{{ $book.Title }}</strong>
+          </div>
+          {{- end }}
+          <span class="home-feature-caption">
+            <span class="home-feature-kicker">CERITA TERBARU</span>
+            <strong>{{ $book.Title }}</strong>
+            <span class="home-feature-link">Baca cerita <span aria-hidden="true">↗</span></span>
+          </span>
+        </a>
+      {{- end }}
+    {{- else }}
+    <div class="home-feature-fallback home-feature-empty" aria-hidden="true">
+      <span>RUANG KARYA</span>
+      <strong>Sebuah cerita baru sedang disiapkan.</strong>
+      <span class="home-feature-orbit"></span>
+    </div>
+    {{- end }}
   </div>
 </section>
 
@@ -24,9 +59,12 @@
     <a class="home-more" href="{{ "/books/" | relURL }}">Semua cerita <span aria-hidden="true">→</span></a>
   </div>
   <div class="home-grid">
-    {{- range first 3 (sort $books "Date" "desc") }}
+    {{- range first 3 $orderedBooks }}
     <article class="home-card">
-      <p class="home-card-kicker">CERITA</p>
+      <div class="home-card-top">
+        <p class="home-card-kicker">CERITA</p>
+        <span class="home-card-mark" aria-hidden="true">01</span>
+      </div>
       <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
       <p>{{ .Description | default .Summary | plainify | htmlUnescape | truncate 150 }}</p>
       <a class="home-card-link" href="{{ .RelPermalink }}">Baca cerita <span aria-hidden="true">→</span></a>
@@ -48,7 +86,10 @@
   <div class="home-grid">
     {{- range first 3 (sort $apps "Date" "desc") }}
     <article class="home-card">
-      <p class="home-card-kicker">{{ .Params.platform | default "APLIKASI" }}</p>
+      <div class="home-card-top">
+        <p class="home-card-kicker">{{ .Params.platform | default "APLIKASI" }}</p>
+        <span class="home-card-mark home-app-mark" aria-hidden="true">APP</span>
+      </div>
       <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
       <p>{{ .Description | default .Summary | plainify | htmlUnescape | truncate 150 }}</p>
       <a class="home-card-link" href="{{ .RelPermalink }}">Detail & unduh <span aria-hidden="true">→</span></a>
