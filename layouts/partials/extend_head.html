@@ -1,0 +1,8 @@
+{{- if and .IsPage (eq .Section "books") }}
+  {{- $bookProtection := resources.Get "js/book-protection.js" | minify | fingerprint }}
+  <script
+    defer
+    src="{{ $bookProtection.RelPermalink }}"
+    integrity="{{ $bookProtection.Data.Integrity }}"
+    crossorigin="anonymous"></script>
+{{- end }}

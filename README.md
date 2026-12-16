@@ -101,8 +101,12 @@ Save manuscripts in `..\naskah-siap-terbit\` and `.exe`/`.apk` files in
 `..\aplikasi-siap-terbit\`, each with the matching `.yaml` metadata file.
 When the Windows task **Paseo Website Publisher** is running, it converts
 and publishes the ready files automatically. App binaries are public GitHub
-Release assets; free ebooks are public downloads. Paid ebooks remain drafts
-until payment and private delivery are configured.
+Release assets. Stories are rendered for online reading only; EPUB files are
+not published as downloads. Each story has a copyright section, generated
+from its author metadata when the manuscript does not include one. Browser
+selection and copy actions are disabled on story content, but this is not DRM
+and cannot prevent screenshots or copying through developer tools. Paid books
+remain drafts until payment and private delivery are configured.
 
 See the parent project's `README.md` and the `README.txt` files in both
 drop folders for exact metadata formats and setup instructions. The site
@@ -137,7 +141,7 @@ blog-hugo/
 │   ├── posts/                    # Blog posts
 │   ├── projects/                 # Project pages
 │   └── about.md                  # About page
-├── layouts/shortcodes/           # Custom shortcodes
+├── layouts/_shortcodes/          # Custom Hugo shortcodes
 ├── scripts/epub-to-hugo.ps1      # EPUB converter
 ├── static/                       # Static assets
 │   ├── images/
