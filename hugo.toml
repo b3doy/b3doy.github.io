@@ -1,4 +1,4 @@
-baseURL = 'https://<USERNAME>.github.io/<REPO_NAME>/'
+baseURL = 'https://b3doy.github.io/'
 title = 'Utis Sutisna — Technical Notes'
 theme = 'PaperMod'
 

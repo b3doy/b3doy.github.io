@@ -34,12 +34,6 @@ jobs:
           hugo-version: '0.170.1'
           extended: true
 
-      - name: Setup Node (for npm packages if needed)
-        uses: actions/setup-node@v4
-        with:
-          node-version: '20'
-          cache: 'npm'
-
       - name: Build
         run: hugo --minify --gc
         env:

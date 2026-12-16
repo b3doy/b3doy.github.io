@@ -1,6 +1,6 @@
 ﻿# Utis Sutisna — Technical Notes (Hugo Blog)
 
-**Live:** https://utis-sutisna.github.io/technical-notes/ (update after deploy)
+**Live:** https://b3doy.github.io/
 
 ## 🚀 Quick Start
 
@@ -13,8 +13,8 @@
 ### Local Development
 ```powershell
 # Clone with submodule (theme)
-git clone --recurse-submodules https://github.com/utis-sutisna/technical-notes.git
-cd technical-notes
+git clone --recurse-submodules https://github.com/b3doy/b3doy.github.io.git
+cd b3doy.github.io
 
 # Or if already cloned:
 git submodule update --init --recursive
@@ -38,42 +38,36 @@ hugo new content projects/my-project.md
 
 ## 📦 Deploy to GitHub Pages (Free, Automatic)
 
-### 1. Create GitHub Repository
-- Go to GitHub → New Repository
-- Name: `technical-notes` (or your choice)
-- Public or Private (Pages works with both)
-- **Don't** initialize with README/License/gitignore
-
-### 2. Push Local Repo
+### Push Local Repo
 ```powershell
 cd "C:\Users\USER\Documents\paseo-ops\blog-hugo"
-git remote add origin https://github.com/utis-sutisna/technical-notes.git
+git remote add origin https://github.com/b3doy/b3doy.github.io.git
 git branch -M main
 git push -u origin main
 ```
 
-### 3. Enable GitHub Pages
+### Enable GitHub Pages
 1. Go to repo **Settings** → **Pages** (left sidebar)
 2. **Source**: "GitHub Actions" (not "Deploy from branch")
 3. Save
 
-### 4. Update `hugo.toml` baseURL
-Edit `hugo.toml`:
-```toml
-baseURL = 'https://utis-sutisna.github.io/technical-notes/'
-```
-Commit & push → GitHub Action builds & deploys automatically.
+The `hugo.toml` base URL is already set to `https://b3doy.github.io/`. Each push to
+`main` builds and deploys the site automatically.
 
 ### 5. Custom Domain (Optional)
 - Add `CNAME` file to `static/` with your domain
-- Configure DNS: `CNAME` → `utis-sutisna.github.io`
+- Configure DNS: `CNAME` → `b3doy.github.io`
 - Enable "Enforce HTTPS" in Pages settings
 
 ---
 
-## 📚 EPUB Auto-Conversion
+## 📚 Legacy EPUB-to-post converter
 
 Drop `.epub` files into `content/epub-input/` → auto-converts to Hugo posts.
+This older utility only creates draft Markdown posts and requires its watcher
+to be started. It is not the DOCX/PDF book pipeline and must not be used for
+paid books: converting a paid EPUB to a full Markdown post would expose its
+contents.
 
 ### Requirements
 ```powershell
@@ -98,6 +92,19 @@ choco install pandoc
 3. Post created at `content/posts/<slug>.md` with front matter
 4. Original EPUB moved to `content/epub-input/processed/`
 5. Post is **draft: true** — review before publishing
+
+---
+
+## DOCX/PDF book preparation
+
+The local preparation tool and instructions are in the parent project:
+`..\tools\book_publisher.py` and `..\docs\ebook-publishing-design.txt`.
+It creates free book pages/EPUBs locally. Paid full EPUB files remain outside
+this Hugo repository and paid preview pages stay drafts until checkout and
+private delivery are configured. The tool does not push or deploy changes.
+The book catalog is linked from the main navigation. Its menu is maintained
+in `config/_default/menus.toml`, which replaces the menu table in `hugo.toml`;
+keep existing navigation entries in that file when editing it.
 
 ---
 
