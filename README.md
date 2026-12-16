@@ -1,4 +1,4 @@
-﻿# Utis Sutisna — Technical Notes (Hugo Blog)
+﻿# b3doy — Catatan Teknis
 
 **Live:** https://b3doy.github.io/
 

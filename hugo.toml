@@ -1,5 +1,5 @@
 baseURL = 'https://b3doy.github.io/'
-title = 'Utis Sutisna — Technical Notes'
+title = 'b3doy — Catatan Teknis'
 theme = 'PaperMod'
 
 defaultContentLanguage = 'id'
@@ -91,7 +91,7 @@ buildExpired = false
   # Basic
   env = 'production'
   description = 'Catatan teknis: geoteknik, batimetri, andal lalin, arsitektur, otomatisasi Python, BIM/CAD'
-  author = 'Utis Sutisna'
+  author = 'b3doy'
   defaultTheme = 'auto'
   disableThemeToggle = false
   ShowReadingTime = true
@@ -111,9 +111,7 @@ buildExpired = false
   # Home page - disable homeInfoParams for now
   # homeInfoParams = []
   socialIcons = [
-    { name = "github", url = "https://github.com/utis-sutisna" },
-    { name = "linkedin", url = "https://linkedin.com/in/utis-sutisna" },
-    { name = "email", url = "mailto:utis@utis.dev" },
+    { name = "github", url = "https://github.com/b3doy" },
   ]
 
   # Profile
@@ -126,12 +124,12 @@ buildExpired = false
   cover = { hidden = false, hiddenInList = false, hiddenInSingle = false, responsiveImages = true, linkFullImages = true }
 
   # Label
-  label = { text = "Utis Sutisna", icon = "favicon.ico", iconHeight = 18 }
+  label = { text = "b3doy", icon = "favicon.ico", iconHeight = 18 }
 
   # Search
   fuseOpts = { isCaseSensitive = false, shouldSort = true, location = 0, distance = 1000, threshold = 0.4, minMatchCharLength = 0, keys = ["title", "permalink", "summary", "content"] }
 
 # Custom params for shortcodes
 [params.custom]
-  authorName = "Utis Sutisna"
+  authorName = "b3doy"
   userName = "Sir Bedoy"
