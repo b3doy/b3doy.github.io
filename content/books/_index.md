@@ -1,6 +1,6 @@
 ---
 title: "Cerita"
-description: "Cerpen dan novel karya Sir Bedoy."
+description: "Cerpen dan novel karya Bedoy."
 ---
 
 Kumpulan cerpen dan novel. Cerita gratis dapat dibaca langsung; cerita berbayar
