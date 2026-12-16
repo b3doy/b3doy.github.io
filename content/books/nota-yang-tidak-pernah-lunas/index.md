@@ -18,8 +18,6 @@ cover:
 
 Di antara angka-angka kecil yang dicoret pensil dan derai hujan di atap seng, tersimpan bukti bahwa orang-orang di Gang Kembang pernah ada. Ketika surat penggusuran datang menjelang malam dan warung bersiap kehilangan pintunya, selembar buku utang berubah menjadi saksi terakhir dari kehidupan yang tak pernah benar-benar lunas.
 
-[Unduh EPUB](book.epub)
-
 ## Baca online
 
 ### Nota yang Tidak Pernah Lunas
