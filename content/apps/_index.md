@@ -1,6 +1,6 @@
 ---
 title: "Aplikasi"
-description: "Aplikasi digital karya Sir Bedoy."
+description: "Aplikasi digital karya Bedoy."
 ---
 
 Aplikasi yang sudah siap digunakan tersedia untuk diunduh. Pilih aplikasi untuk
