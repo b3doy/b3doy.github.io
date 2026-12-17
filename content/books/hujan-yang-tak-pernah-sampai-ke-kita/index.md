@@ -1,10 +1,10 @@
 ---
 title: Hujan yang Tak Pernah Sampai ke Kita
 author: Bedoy
-date: 2026-12-17T14:19:35+0700
+date: 2026-12-17T14:24:32+0700
 draft: false
 generated_by: site_publisher
-source_fingerprint: 1deac98f9ea1c474d1485fdd3416fa9b6f1525253987e994ddb739716b5e039a
+source_fingerprint: ce8ee35354295a127530d9eb7ef009020b9540a1112bf5804c5a06f68e2c932c
 summary: Cinta mereka tidak tumbuh di atas bunga atau janji manis, melainkan di atas
   uang receh yang dihitung dua kali, gorengan sepiring berdua, dan tawa jujur di bawah
   lampu neon yang berkedip. Ketika kenyataan kota terus menagih dan jarak memaksa
@@ -26,6 +26,8 @@ Cinta mereka tidak tumbuh di atas bunga atau janji manis, melainkan di atas uang
 Hak cipta © 2026 Bedoy\. Seluruh hak cipta dilindungi\. Dilarang menyalin, memperbanyak, atau mendistribusikan karya ini tanpa izin tertulis dari pemegang hak cipta\.
 
 ## Baca online
+
+Hujan yang Tak Pernah Sampai ke Kita
 
 \*
 
