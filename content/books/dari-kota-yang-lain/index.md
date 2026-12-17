@@ -1,10 +1,10 @@
 ---
 title: Hujan yang Tak Pernah Sampai ke Kita - Dari Kota yang Lain
 author: Bedoy
-date: 2026-12-17T13:27:43+0700
+date: 2026-12-17T17:44:04+0700
 draft: false
 generated_by: site_publisher
-source_fingerprint: 2b6f1883182ca2284c41ef2b358670c00559c7d9758816ea1981c13774a879ea
+source_fingerprint: 0a39aad66682b26d4fa2d19ba3dba1352cac87de27e93a25ca0a803adfcb4f0f
 summary: Di kota baru yang asing dan bising, langkah kaki tak lagi dihitung, dan makan
   malam sering ditukar dengan selembar slip kiriman pos untuk ibu di kampung. Namun
   di rak terbawah sebuah toko buku bekas dekat terminal, Laras menemukan potongan
