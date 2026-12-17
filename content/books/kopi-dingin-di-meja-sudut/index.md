@@ -1,10 +1,10 @@
 ---
 title: Kopi Dingin di Meja Sudut
 author: Bedoy
-date: 2026-12-16T12:35:01+0700
+date: 2026-12-17T14:32:05+0700
 draft: false
 generated_by: site_publisher
-source_fingerprint: d618212c016aaa8ba4f96497e7fbec10191b1fe03bce65b41a7c3757d27fb52c
+source_fingerprint: 7b41ed1941a3150bbcdd68ee7e4f4eb29b0578cdbe405b7f9e29b757e5ca837f
 summary: Selama sebelas tahun, secangkir kopi dingin selalu menanti di meja nomor
   enam—saksi bisu dari kesetiaan dan duka yang tak terucap di sudut warung. Hingga
   suatu malam, hadir seseorang yang tidak meminta kenangan itu dihapus, melainkan
@@ -25,6 +25,8 @@ Selama sebelas tahun, secangkir kopi dingin selalu menanti di meja nomor enam—
 Hak cipta © 2026 Bedoy\. Seluruh hak cipta dilindungi\. Dilarang menyalin, memperbanyak, atau mendistribusikan karya ini tanpa izin tertulis dari pemegang hak cipta\.
 
 ## Baca online
+
+### Kopi Dingin di Meja Sudut
 
 ### I\.
 
