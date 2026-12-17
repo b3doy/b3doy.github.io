@@ -1,10 +1,10 @@
 ---
 title: Sobekan Penantian
 author: Bedoy
-date: 2026-12-17T14:51:49+0700
+date: 2026-12-17T14:56:25+0700
 draft: false
 generated_by: site_publisher
-source_fingerprint: 50ca248f043fc485c038068274476acc575b311f51f1151d914ba7489e02aa50
+source_fingerprint: bdef4bb37f51502ce2575c8ce155e9bb8363e5ddd9334a234f2d01599b4a61e2
 summary: Sajak ini menggambarkan kelelahan batin dan keputusasaan seseorang yang menanti
   harapan di tengah malam yang kian gelap.
 book_status: free
@@ -26,8 +26,46 @@ Hak cipta © 2026 Bedoy\. Seluruh hak cipta dilindungi\. Dilarang menyalin, memp
 
 ### Sobekan Penantian
 
+\*\*\*
 
 
-Merah atau jingga? Selembar senja itu perlahan dilahap hitam\. Pekat atau tidak? Seirama dengan bintang yang belum datang\. Tiang-tiang itu mulai memancar\. Menyorot arah jalan yang buyar\. Dan pahit kopi ini tak lagi terasa\. Berganti seperti senja yang menjadi hambar\. Lantas apa yang harus ditunggu? Apa yang ingin dicari? Masih sanggupkah untuk duduk? Atau bangkit untuk berlari? Berlari mengejar harapan yang tak kunjung datang\. Berlari mengejar mimpi yang tak bertepi juga, Berlari dari kenyataan yang terus menyambar\. Sabar kawan, malaikat maut akan segera datang\.
+
+Merah atau jingga?
+
+Selembar senja itu perlahan dilahap hitam\.
+
+Pekat atau tidak?
+
+Seirama dengan bintang yang belum datang\.
+
+\*\*\*
+
+Tiang-tiang itu mulai memancar\.
+
+Menyorot arah jalan yang buyar\.
+
+Dan pahit kopi ini tak lagi terasa\.
+
+Berganti seperti senja yang menjadi hambar\.
+
+\*\*\*
+
+Lantas apa yang harus ditunggu?
+
+Apa yang ingin dicari?
+
+Masih sanggupkah untuk duduk?
+
+Atau bangkit untuk berlari?
+
+\*\*\*
+
+Berlari mengejar harapan yang tak kunjung datang\.
+
+Berlari mengejar mimpi yang tak bertepi juga,
+
+Berlari dari kenyataan yang terus menyambar\.
+
+Sabar kawan, malaikat maut akan segera datang\.
 
 {{< /book-content >}}
