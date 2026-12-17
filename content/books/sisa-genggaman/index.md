@@ -1,10 +1,10 @@
 ---
 title: Sisa Genggaman
 author: Bedoy
-date: 2026-12-17T14:49:31+0700
+date: 2026-12-17T14:54:01+0700
 draft: false
 generated_by: site_publisher
-source_fingerprint: 80f7a07dac81131a1f78f8e4b54f660cc5c9efcbcb44713ea7a15c27cac89d53
+source_fingerprint: d597377a9e3dd686872367e21c80978cfa18de146e1433d654414c3a40e1b2ba
 summary: sajak tentang cinta yang perlahan kehilangan tempat untuk pulang. Tentang
   dua orang yang pernah berbagi kopi, percakapan, dan genggaman tangan di tengah riuhnya
   kota, hingga akhirnya hanya tersisa kenangan, kesepian, dan janji-janji yang tak
@@ -36,6 +36,8 @@ Di warung kopi atau dimanapun asal tidak pudar,
 
 Kau duduk diam, seperti doa yang tak terjawab kabar\.
 
+\*\*\*
+
 Kopi kita pahit, gula pun tak sempat larut,
 
 Kau bilang malam ini kota terasa begitu kalut,
@@ -43,6 +45,8 @@ Kau bilang malam ini kota terasa begitu kalut,
 Aku tak menjawab, hanya menatap cangkir yang kusam,
 
 Sebab kata-kata di kota ini selalu berakhir di ujung gang yang kelam\.
+
+\*\*\*
 
 Kita berjalan di trotoar yang basah oleh hujan,
 
@@ -52,6 +56,8 @@ Lampu jalan berkedip, seperti mata yang lelah menahan,
 
 Dan kita berdua diam—dua bayangan yang enggan bertahan\.
 
+\*\*\*
+
 Kau bilang, "Nanti kita cari rumah yang tak terlalu jauh,"
 
 Aku bilang, "Iya," padahal tahu itu hanya janji yang manis dan rapuh,
@@ -59,6 +65,8 @@ Aku bilang, "Iya," padahal tahu itu hanya janji yang manis dan rapuh,
 Sebab di kota ini rumah hanyalah nama lain dari bertahan,
 
 Dan cinta hanyalah cara lain untuk saling melupakan perlahan\.
+
+\*\*\*
 
 Suatu malam kau tak datang, dan aku hanya diam,
 
@@ -68,6 +76,8 @@ Perempuan di balik meja menatapku dengan mata yang lelah,
 
 Dan aku pura-pura tak melihat, seperti pura-pura tak salah\.
 
+\*\*\*
+
 Kini aku duduk di kursi yang sama, sendiri,
 
 Menghitung mobil yang lewat, menghitung hari,
@@ -75,6 +85,8 @@ Menghitung mobil yang lewat, menghitung hari,
 Kota tetap ramai, lampunya tetap berpijar,
 
 Tapi tak ada lagi yang menggenggam tanganku di trotoar basah yang samar\.
+
+\*\*\*
 
 Kalau kau membaca ini di kota yang jauh,
 
