@@ -1,10 +1,10 @@
 ---
 title: Hujan yang Tak Pernah Sampai ke Kita
 author: Bedoy
-date: 2026-12-17T14:28:28+0700
+date: 2026-12-17T15:01:10+0700
 draft: false
 generated_by: site_publisher
-source_fingerprint: 5a3f52a752d86da5363d50aa058a43464a0b0e30f33d9b04617f02a9b1466108
+source_fingerprint: 9096e75a54143d0461702c1ea3eceb599672e14885de6fbc8e92cadd2383d7d0
 summary: Cinta mereka tidak tumbuh di atas bunga atau janji manis, melainkan di atas
   uang receh yang dihitung dua kali, gorengan sepiring berdua, dan tawa jujur di bawah
   lampu neon yang berkedip. Ketika kenyataan kota terus menagih dan jarak memaksa
@@ -34,6 +34,8 @@ Hak cipta © 2026 Bedoy\. Seluruh hak cipta dilindungi\. Dilarang menyalin, memp
 ### I\.
 
 Aku menulis ini bukan untuk diterbitkan\. Aku menulis ini karena ada hal-hal yang hanya bisa kusebut kalau tidak ada yang mendengarkan\.
+
+\*\*\*
 
 Kami pertama kali bertemu bukan di tempat yang pantas untuk sebuah awal cerita\. Bukan di kafe dengan lampu kuning yang hangat, bukan di perpustakaan dengan rak tinggi dan bau buku tua, bukan pula di halte bus yang kebetulan sama\. Kami bertemu di warung kopi pinggir jalan, di bawah neon yang berkedip seperti mata lelah, tempat orang-orang datang bukan untuk bercinta, tapi untuk bertahan sampai pagi\. Warung itu tidak punya nama\. Di papan kayunya hanya tertulis ‘Kopi’ dengan huruf yang sudah pudar, dan di bawahnya, dengan spidol yang hampir kering, seseorang pernah menambahkan ‘dan doa’\.
 
