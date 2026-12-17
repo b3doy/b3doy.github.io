@@ -1,10 +1,10 @@
 ---
 title: Sobekan Penantian
 author: Bedoy
-date: 2026-12-17T14:23:05+0700
+date: 2026-12-17T14:27:08+0700
 draft: false
 generated_by: site_publisher
-source_fingerprint: 7ebd23806189711bc02a8ea425cf36bd6b4ac73e3a8807fe0c7296b420de26d6
+source_fingerprint: c3f159b46db772ce4d790798c0df2abc0d0be8a8e72783003677dd6a965cf62b
 summary: Sajak ini menggambarkan kelelahan batin dan keputusasaan seseorang yang menanti
   harapan di tengah malam yang kian gelap.
 book_status: free
@@ -24,13 +24,13 @@ Hak cipta © 2026 Bedoy\. Seluruh hak cipta dilindungi\. Dilarang menyalin, memp
 
 ## Baca online
 
-Merah atau jingga?
+Merah atau jingga? -------------------------------------------------------------------------------
 
-Selembar senja itu perlahan dilahap hitam\.
+Selembar senja itu perlahan dilahap hitam\. ----------------------------------------------
 
-Pekat atau tidak?
+Pekat atau tidak? ---------------------------------------------------------------------------
 
-Seirama dengan bintang yang belum datang\.
+Seirama dengan bintang yang belum datang\. -------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Tiang-tiang itu mulai memancar\.
 
