@@ -1,10 +1,10 @@
 ---
 title: Nota yang Tidak Pernah Lunas
 author: Bedoy
-date: 2026-12-16T12:11:31+0700
+date: 2026-12-17T14:35:11+0700
 draft: false
 generated_by: site_publisher
-source_fingerprint: e65619b7f50284046625afdf2668ed8f15c9e6ed914647f07dc5837c3bc0b6d1
+source_fingerprint: 34ead32e5cfc39f18d7e7a830fb3d72734822c5e9aa069f29a8a30255702f5d4
 summary: Di antara angka-angka kecil yang dicoret pensil dan derai hujan di atap seng,
   tersimpan bukti bahwa orang-orang di Gang Kembang pernah ada. Ketika surat penggusuran
   datang menjelang malam dan warung bersiap kehilangan pintunya, selembar buku utang
@@ -25,6 +25,8 @@ Di antara angka-angka kecil yang dicoret pensil dan derai hujan di atap seng, te
 Hak cipta © 2026 Bedoy\. Seluruh hak cipta dilindungi\. Dilarang menyalin, memperbanyak, atau mendistribusikan karya ini tanpa izin tertulis dari pemegang hak cipta\.
 
 ## Baca online
+
+### Nota yang Tidak Pernah Lunas
 
 Hujan mulai turun ketika lampu-lampu di Gang Kembang mati satu per satu\. Air mengalir di tepi jalan, membawa bungkus mie dan puntung rokok ke selokan\. Warung Pak Jaya masih buka\. Lampu putih di atas etalase berkedip sebentar-sebentar, seperti sedang mempertimbangkan apakah malam itu layak diteruskan\.
 
