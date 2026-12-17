@@ -51,8 +51,8 @@ Sejak malam itu, kami mulai sering bertemu\. Bukan karena janji, tapi karena keb
 
 Lanjutkan baca:
 
-http://lynk\.id/b3doy/m4xkowpmgroq
+[http://lynk.id/b3doy/m4xkowpmgroq](http://lynk.id/b3doy/m4xkowpmgroq)
 
-http://lynk\.id/b3doy/m4xkowpmgroq/checkout
+[http://lynk.id/b3doy/m4xkowpmgroq/checkout](http://lynk.id/b3doy/m4xkowpmgroq/checkout)
 
 {{< /book-content >}}
