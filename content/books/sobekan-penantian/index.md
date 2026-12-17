@@ -1,10 +1,10 @@
 ---
 title: Sobekan Penantian
 author: Bedoy
-date: 2026-12-17T14:27:08+0700
+date: 2026-12-17T14:31:32+0700
 draft: false
 generated_by: site_publisher
-source_fingerprint: c3f159b46db772ce4d790798c0df2abc0d0be8a8e72783003677dd6a965cf62b
+source_fingerprint: 58b35d2569639a9bb5a98ef2b7cd29ce23d7e993b1815c01de04554061f86952
 summary: Sajak ini menggambarkan kelelahan batin dan keputusasaan seseorang yang menanti
   harapan di tengah malam yang kian gelap.
 book_status: free
@@ -24,36 +24,40 @@ Hak cipta © 2026 Bedoy\. Seluruh hak cipta dilindungi\. Dilarang menyalin, memp
 
 ## Baca online
 
-Merah atau jingga? -------------------------------------------------------------------------------
+### Sobekan Penantian
 
-Selembar senja itu perlahan dilahap hitam\. ----------------------------------------------
 
-Pekat atau tidak? ---------------------------------------------------------------------------
 
-Seirama dengan bintang yang belum datang\. -------------------------------------------------------------------------------------------------------------------------------------------------------
+### Merah atau jingga?
 
-Tiang-tiang itu mulai memancar\.
+### Selembar senja itu perlahan dilahap hitam\.
 
-Menyorot arah jalan yang buyar\.
+### Pekat atau tidak?
 
-Dan pahit kopi ini tak lagi terasa\.
+### Seirama dengan bintang yang belum datang\.
 
-Berganti seperti senja yang menjadi hambar\.
+### Tiang-tiang itu mulai memancar\.
 
-Lantas apa yang harus ditunggu?
+### Menyorot arah jalan yang buyar\.
 
-Apa yang ingin dicari?
+### Dan pahit kopi ini tak lagi terasa\.
 
-Masih sanggupkah untuk duduk?
+### Berganti seperti senja yang menjadi hambar\.
 
-Atau bangkit untuk berlari?
+### Lantas apa yang harus ditunggu?
 
-Berlari mengejar harapan yang tak kunjung datang\.
+### Apa yang ingin dicari?
 
-Berlari mengejar mimpi yang tak bertepi juga,
+### Masih sanggupkah untuk duduk?
 
-Berlari dari kenyataan yang terus menyambar\.
+### Atau bangkit untuk berlari?
 
-Sabar kawan, malaikat maut akan segera datang\.
+### Berlari mengejar harapan yang tak kunjung datang\.
+
+### Berlari mengejar mimpi yang tak bertepi juga,
+
+### Berlari dari kenyataan yang terus menyambar\.
+
+### Sabar kawan, malaikat maut akan segera datang\.
 
 {{< /book-content >}}
