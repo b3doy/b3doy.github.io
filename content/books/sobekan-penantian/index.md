@@ -1,10 +1,10 @@
 ---
 title: Sobekan Penantian
 author: Bedoy
-date: 2026-12-17T14:31:32+0700
+date: 2026-12-17T14:36:41+0700
 draft: false
 generated_by: site_publisher
-source_fingerprint: 58b35d2569639a9bb5a98ef2b7cd29ce23d7e993b1815c01de04554061f86952
+source_fingerprint: 440d3fec371ae01722e9690ca2223709901fb17773172753a4413c836a9c8f22
 summary: Sajak ini menggambarkan kelelahan batin dan keputusasaan seseorang yang menanti
   harapan di tengah malam yang kian gelap.
 book_status: free
