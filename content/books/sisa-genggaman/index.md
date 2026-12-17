@@ -1,10 +1,10 @@
 ---
 title: Sisa Genggaman
 author: Bedoy
-date: 2026-12-17T14:37:41+0700
+date: 2026-12-17T14:45:50+0700
 draft: false
 generated_by: site_publisher
-source_fingerprint: ca3d7dacdbe058ad0e8084b67c7a76574412a0d51493f7cd9106e274a1df7b20
+source_fingerprint: 85225cadfaad7a8d98d3515acc7f2143181de40344ed1f7b3984290ba7817e85
 summary: sajak tentang cinta yang perlahan kehilangan tempat untuk pulang. Tentang
   dua orang yang pernah berbagi kopi, percakapan, dan genggaman tangan di tengah riuhnya
   kota, hingga akhirnya hanya tersisa kenangan, kesepian, dan janji-janji yang tak
@@ -28,18 +28,60 @@ Hak cipta © 2026 Bedoy\. Seluruh hak cipta dilindungi\. Dilarang menyalin, memp
 
 ### Sisa Genggaman
 
-### Kota menyalakan lampu, satu per satu, kita bertemu di tempat yang tak pernah kita tuju, di warung kopi atau dimanapun asal tidak pudar, kau duduk diam, seperti doa yang tak terjawab kabar\.
+Kota menyalakan lampu, satu per satu,
 
-### Kopi kita pahit, gula pun tak sempat larut, kau bilang malam ini kota terasa begitu kalut, aku tak menjawab, hanya menatap cangkir yang kusam, sebab kata-kata di kota ini selalu berakhir di ujung gang yang kelam\.
+Kita bertemu di tempat yang tak pernah kita tuju,
 
-### Kita berjalan di trotoar yang basah oleh hujan, kau genggam tanganku seperti orang yang takut kehilangan, lampu jalan berkedip, seperti mata yang lelah menahan, dan kita berdua diam—dua bayangan yang enggan bertahan\.
+Di warung kopi atau dimanapun asal tidak pudar,
 
-### Kau bilang, "Nanti kita cari rumah yang tak terlalu jauh," aku bilang, "Iya," padahal tahu itu hanya janji yang manis dan rapuh, sebab di kota ini rumah hanyalah nama lain dari bertahan, dan cinta hanyalah cara lain untuk saling melupakan perlahan\.
+Kau duduk diam, seperti doa yang tak terjawab kabar\.
 
-### Suatu malam kau tak datang, dan aku hanya diam, kopi tetap kupesan, meski dingin, meski tenggelam, perempuan di balik meja menatapku dengan mata yang lelah, dan aku pura-pura tak melihat, seperti pura-pura tak salah\.
+Kopi kita pahit, gula pun tak sempat larut,
 
-### Kini aku duduk di kursi yang sama, sendiri, menghitung mobil yang lewat, menghitung hari, kota tetap ramai, lampunya tetap berpijar, tapi tak ada lagi yang menggenggam tanganku di trotoar basah yang samar\.
+Kau bilang malam ini kota terasa begitu kalut,
 
-### Kalau kau membaca ini di kota yang jauh, jangan menoleh, jangan pulang, jangan mengeluh, sebab cinta di kota ini hanya bertahan sampai pagi, dan kita berdua sudah terlalu lelah untuk mencoba lagi\.
+Aku tak menjawab, hanya menatap cangkir yang kusam,
+
+Sebab kata-kata di kota ini selalu berakhir di ujung gang yang kelam\.
+
+Kita berjalan di trotoar yang basah oleh hujan,
+
+Kau genggam tanganku seperti orang yang takut kehilangan,
+
+Lampu jalan berkedip, seperti mata yang lelah menahan,
+
+Dan kita berdua diam—dua bayangan yang enggan bertahan\.
+
+Kau bilang, "Nanti kita cari rumah yang tak terlalu jauh,"
+
+Aku bilang, "Iya," padahal tahu itu hanya janji yang manis dan rapuh,
+
+Sebab di kota ini rumah hanyalah nama lain dari bertahan,
+
+Dan cinta hanyalah cara lain untuk saling melupakan perlahan\.
+
+Suatu malam kau tak datang, dan aku hanya diam,
+
+Kopi tetap kupesan, meski dingin, meski tenggelam,
+
+Perempuan di balik meja menatapku dengan mata yang lelah,
+
+Dan aku pura-pura tak melihat, seperti pura-pura tak salah\.
+
+Kini aku duduk di kursi yang sama, sendiri,
+
+Menghitung mobil yang lewat, menghitung hari,
+
+Kota tetap ramai, lampunya tetap berpijar,
+
+Tapi tak ada lagi yang menggenggam tanganku di trotoar basah yang samar\.
+
+Kalau kau membaca ini di kota yang jauh,
+
+Jangan menoleh, jangan pulang, jangan mengeluh,
+
+Sebab cinta di kota ini hanya bertahan sampai pagi,
+
+Dan kita berdua sudah terlalu lelah untuk mencoba lagi\.
 
 {{< /book-content >}}
