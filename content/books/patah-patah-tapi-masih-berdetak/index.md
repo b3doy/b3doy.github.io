@@ -1,10 +1,10 @@
 ---
 title: Hujan yang Tak Pernah Sampai ke Kita - Patah-patah Tapi Masih Berdetak
 author: Bedoy
-date: 2026-12-17T13:30:52+0700
+date: 2026-12-17T17:45:30+0700
 draft: false
 generated_by: site_publisher
-source_fingerprint: 67b3983179667ff0a36477e3f891006422cc9412e51b7f3307748b0f7b2a6ef1
+source_fingerprint: 077623a4a381ef21679cbfc860e9814bd98a184167f97d732a423258534554ab
 summary: Seperti arloji tua yang berdetak patah-patah namun enggan berhenti, pertemuan
   kembali Indra dan Laras tidak hadir dengan pelukan dramatis, melainkan lewat percakapan
   sunyi di terminal antarkota dan keberanian untuk mencoba sekali lagi. Di warung
