@@ -1,10 +1,10 @@
 ---
 title: Hujan yang Tak Pernah Sampai ke Kita
 author: Bedoy
-date: 2026-12-17T13:01:21+0700
+date: 2026-12-17T14:19:35+0700
 draft: false
 generated_by: site_publisher
-source_fingerprint: 599973027fbb5a81474c346d6cd075c581e65425a84b9caa4cea7c57190db40a
+source_fingerprint: 1deac98f9ea1c474d1485fdd3416fa9b6f1525253987e994ddb739716b5e039a
 summary: Cinta mereka tidak tumbuh di atas bunga atau janji manis, melainkan di atas
   uang receh yang dihitung dua kali, gorengan sepiring berdua, dan tawa jujur di bawah
   lampu neon yang berkedip. Ketika kenyataan kota terus menagih dan jarak memaksa
@@ -51,8 +51,8 @@ Sejak malam itu, kami mulai sering bertemu\. Bukan karena janji, tapi karena keb
 
 Lanjutkan baca:
 
-[http://lynk.id/b3doy/m4xkowpmgroq](http://lynk.id/b3doy/m4xkowpmgroq)
+[http://lynk\.id/b3doy/m4xkowpmgroq](http://lynk.id/b3doy/m4xkowpmgroq)
 
-[http://lynk.id/b3doy/m4xkowpmgroq/checkout](http://lynk.id/b3doy/m4xkowpmgroq/checkout)
+[http://lynk\.id/b3doy/m4xkowpmgroq/checkout](http://lynk.id/b3doy/m4xkowpmgroq/checkout)
 
 {{< /book-content >}}
