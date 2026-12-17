@@ -1,10 +1,10 @@
 ---
 title: Sisa Genggaman
 author: Bedoy
-date: 2026-12-17T14:45:50+0700
+date: 2026-12-17T14:49:31+0700
 draft: false
 generated_by: site_publisher
-source_fingerprint: 85225cadfaad7a8d98d3515acc7f2143181de40344ed1f7b3984290ba7817e85
+source_fingerprint: 80f7a07dac81131a1f78f8e4b54f660cc5c9efcbcb44713ea7a15c27cac89d53
 summary: sajak tentang cinta yang perlahan kehilangan tempat untuk pulang. Tentang
   dua orang yang pernah berbagi kopi, percakapan, dan genggaman tangan di tengah riuhnya
   kota, hingga akhirnya hanya tersisa kenangan, kesepian, dan janji-janji yang tak
