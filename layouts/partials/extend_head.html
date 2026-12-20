@@ -6,3 +6,11 @@
     integrity="{{ $bookProtection.Data.Integrity }}"
     crossorigin="anonymous"></script>
 {{- end }}
+{{- if or .IsHome (eq .Section "apps") }}
+  {{- $appDownloads := resources.Get "js/app-download-counts.js" | minify | fingerprint }}
+  <script
+    defer
+    src="{{ $appDownloads.RelPermalink }}"
+    integrity="{{ $appDownloads.Data.Integrity }}"
+    crossorigin="anonymous"></script>
+{{- end }}

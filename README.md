@@ -108,6 +108,11 @@ selection and copy actions are disabled on story content, but this is not DRM
 and cannot prevent screenshots or copying through developer tools. Paid books
 remain drafts until payment and private delivery are configured.
 
+Application download counts on the site come from the matching GitHub Release
+asset and are fetched in the visitor's browser. Per-story reader counts require
+a separate analytics/counter service; GitHub Pages does not provide per-page
+visitor totals.
+
 The About page is editable at `content/about.md`. The book/app publisher does
 not overwrite that file; commit and push changes to publish your own text.
 

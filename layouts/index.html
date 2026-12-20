@@ -92,6 +92,12 @@
       </div>
       <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
       <p>{{ .Description | default .Summary | plainify | htmlUnescape | truncate 150 }}</p>
+      {{- $releaseTag := replaceRE "^.*/tag/" "" .Params.release_url }}
+      {{- $assetName := replaceRE "^.*/" "" .Params.download_url }}
+      <p class="app-download-count"
+        data-app-download-count
+        data-release-tag="{{ $releaseTag }}"
+        data-asset-name="{{ $assetName }}">Jumlah unduhan: memuat…</p>
       <a class="home-card-link" href="{{ .RelPermalink }}">Detail & unduh <span aria-hidden="true">→</span></a>
     </article>
     {{- else }}

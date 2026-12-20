@@ -1,0 +1,42 @@
+{{- define "main" }}
+{{- $pages := .RegularPages.ByDate.Reverse }}
+
+<header class="page-header">
+  {{- partial "breadcrumbs.html" . }}
+  <h1>{{ .Title }}</h1>
+  {{- with .Description }}
+  <div class="post-description">{{ . | markdownify }}</div>
+  {{- end }}
+  <p class="app-download-total" data-app-download-total>Jumlah unduhan seluruh aplikasi: menghitung…</p>
+</header>
+
+{{- if .Content }}
+<div class="post-content md-content">
+  {{- if not (.Param "disableAnchoredHeadings") }}
+  {{- partial "anchored_headings.html" .Content -}}
+  {{- else }}{{ .Content }}{{ end }}
+</div>
+{{- end }}
+
+{{- range $pages }}
+  {{- $releaseTag := replaceRE "^.*/tag/" "" .Params.release_url }}
+  {{- $assetName := replaceRE "^.*/" "" .Params.download_url }}
+<article class="post-entry app-entry">
+  <header class="entry-header">
+    <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+  </header>
+  <div class="entry-content">
+    <p>{{ .Description | default .Summary | plainify | htmlUnescape | truncate 220 }}</p>
+  </div>
+  <footer class="entry-footer">
+    {{ .Params.platform | default "Aplikasi" }} · Versi {{ .Params.version }} ·
+    <span
+      class="app-download-count"
+      data-app-download-count
+      data-release-tag="{{ $releaseTag }}"
+      data-asset-name="{{ $assetName }}">Unduhan: memuat…</span>
+  </footer>
+  <a class="entry-link" aria-label="Detail {{ .Title | plainify }}" href="{{ .RelPermalink }}"></a>
+</article>
+{{- end }}
+{{- end }}

@@ -1,0 +1,11 @@
+{{- if and .IsPage (eq .Section "apps") }}
+  {{- $releaseTag := replaceRE "^.*/tag/" "" .Params.release_url }}
+  {{- $assetName := replaceRE "^.*/" "" .Params.download_url }}
+  <p class="app-download-count-line">
+    <span
+      class="app-download-count"
+      data-app-download-count
+      data-release-tag="{{ $releaseTag }}"
+      data-asset-name="{{ $assetName }}">Jumlah unduhan: memuat…</span>
+  </p>
+{{- end }}
