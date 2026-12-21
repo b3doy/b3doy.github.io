@@ -14,3 +14,15 @@
     integrity="{{ $appDownloads.Data.Integrity }}"
     crossorigin="anonymous"></script>
 {{- end }}
+{{- if eq .Section "books" }}
+  {{- $readerCounts := resources.Get "js/reader-counts.js" | minify | fingerprint }}
+  <script
+    data-goatcounter="{{ site.Params.goatCounter.endpoint }}"
+    async
+    src="https://gc.zgo.at/count.js"></script>
+  <script
+    defer
+    src="{{ $readerCounts.RelPermalink }}"
+    integrity="{{ $readerCounts.Data.Integrity }}"
+    crossorigin="anonymous"></script>
+{{- end }}

@@ -132,3 +132,6 @@ buildExpired = false
 [params.custom]
   authorName = "b3doy"
   userName = "Bedoy"
+
+[params.goatCounter]
+  endpoint = "https://b3doy.goatcounter.com/count"

@@ -1,0 +1,29 @@
+{{- $meta := slice }}
+
+{{- if not .Date.IsZero -}}
+  {{- $meta = $meta | append (printf "<span title='%s'>%s</span>" (.Date | time.Format "2006-01-02T15:04:05-07:00") (.Date | time.Format (default ":date_long" site.Params.DateFormat))) }}
+{{- end }}
+
+{{- if (.Param "ShowReadingTime") -}}
+  {{- $meta = $meta | append (printf "<span>%s</span>" (i18n "read_time" .ReadingTime | default (printf "%d min" .ReadingTime))) }}
+{{- end }}
+
+{{- if (.Param "ShowWordCount") -}}
+  {{- $meta = $meta | append (printf "<span>%s</span>" (i18n "words" .WordCount | default (printf "%d words" .WordCount))) }}
+{{- end }}
+
+{{- if and (eq .Section "books") site.Params.goatCounter.endpoint -}}
+  {{- $counterBase := strings.TrimSuffix "/count" site.Params.goatCounter.endpoint -}}
+  {{- $counter := printf `<span class="reader-count" data-reader-count data-path="%s" data-counter-base="%s">Dibaca: menghitung…</span>` .RelPermalink $counterBase -}}
+  {{- $meta = $meta | append $counter }}
+{{- end }}
+
+{{- if not (.Param "hideAuthor") -}}
+  {{- with (partial "author.html" .) }}
+    {{- $meta = $meta | append (printf "<span>%s</span>" .) }}
+  {{- end }}
+{{- end }}
+
+{{- with $meta }}
+  {{- delimit . "&nbsp;·&nbsp;" | safeHTML -}}
+{{- end -}}

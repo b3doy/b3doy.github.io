@@ -109,9 +109,12 @@ and cannot prevent screenshots or copying through developer tools. Paid books
 remain drafts until payment and private delivery are configured.
 
 Application download counts on the site come from the matching GitHub Release
-asset and are fetched in the visitor's browser. Per-story reader counts require
-a separate analytics/counter service; GitHub Pages does not provide per-page
-visitor totals.
+asset and are fetched in the visitor's browser. GitHub Pages does not provide
+per-page visitor totals on its own.
+
+Story view counts are tracked and displayed using GoatCounter. To show public
+counts, enable **Allow adding visitor counts on your website** in the GoatCounter
+site settings. GoatCounter caches these counters for up to four hours.
 
 The About page is editable at `content/about.md`. The book/app publisher does
 not overwrite that file; commit and push changes to publish your own text.
