@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jelajah Sukabumi — Unduh Pembaruan APK</title>
+  <style>
+    :root {
+      --bg: #f6f8f6;
+      --card: #ffffff;
+      --primary: #1b5e3a;
+      --primary-hover: #14472c;
+      --text: #1c2420;
+      --muted: #5f6d65;
+      --border: #dce5df;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      display: flex;
+      justify-content: center;
+      padding: 24px 16px;
+    }
+    .card {
+      width: 100%;
+      max-width: 540px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+    }
+    h1 { margin: 0 0 6px; font-size: 1.5rem; color: var(--primary); }
+    .subtitle { margin: 0 0 18px; color: var(--muted); font-size: 0.95rem; }
+    .badge {
+      display: inline-block;
+      background: #e3f2ea;
+      color: var(--primary);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.88rem;
+      margin-bottom: 16px;
+    }
+    .btn {
+      display: inline-block;
+      width: 100%;
+      text-align: center;
+      background: var(--primary);
+      color: #fff;
+      text-decoration: none;
+      padding: 14px 18px;
+      border-radius: 14px;
+      font-weight: 600;
+      font-size: 1rem;
+      margin: 8px 0 18px;
+    }
+    .btn:hover { background: var(--primary-hover); }
+    h2 { font-size: 1rem; margin: 0 0 8px; }
+    ul { margin: 0; padding-left: 20px; color: var(--muted); line-height: 1.6; }
+    .meta { margin-top: 18px; font-size: 0.82rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>Jelajah Sukabumi</h1>
+    <p class="subtitle">Panduan Wisata &amp; Pasar Lokal Kota &amp; Kabupaten Sukabumi</p>
+    <div class="badge" id="versionBadge">Memuat versi terbaru...</div>
+    <a class="btn" id="downloadBtn" href="./jelajah-sukabumi-latest.apk">Download APK Terbaru</a>
+    <h2>Catatan Pembaruan</h2>
+    <ul id="changelogList">
+      <li>Memuat daftar perubahan...</li>
+    </ul>
+    <p class="meta" id="publishedMeta"></p>
+  </main>
+
+  <script>
+    fetch('./version.json?t=' + Date.now())
+      .then(r => r.json())
+      .then(data => {
+        document.getElementById('versionBadge').textContent =
+          `Versi ${data.latestVersionName} (build ${data.latestVersionCode})`;
+        const btn = document.getElementById('downloadBtn');
+        btn.href = data.apkUrl || './jelajah-sukabumi-latest.apk';
+        btn.textContent = `Download APK v${data.latestVersionName}`;
+        const list = document.getElementById('changelogList');
+        list.innerHTML = '';
+        (data.changelog || []).forEach(item => {
+          const li = document.createElement('li');
+          li.textContent = item;
+          list.appendChild(li);
+        });
+        if (data.publishedAt) {
+          document.getElementById('publishedMeta').textContent =
+            `Dirilis: ${data.publishedAt}`;
+        }
+      })
+      .catch(() => {
+        document.getElementById('versionBadge').textContent = 'Versi Terbaru';
+      });
+  </script>
+</body>
+</html>

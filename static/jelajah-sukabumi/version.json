@@ -1,0 +1,15 @@
+{
+  "latestVersionCode": 3,
+  "latestVersionName": "1.0.2",
+  "minSupportedVersionCode": 1,
+  "forceUpdate": false,
+  "apkUrl": "https://b3doy.github.io/jelajah-sukabumi/jelajah-sukabumi-latest.apk",
+  "releasePageUrl": "https://b3doy.github.io/jelajah-sukabumi/",
+  "changelog": [
+    "Perbaikan link Google Place agar terkunci ke Sukabumi",
+    "Konsistensi destinasi antar perangkat & deduplikasi nama",
+    "Filter destinasi alam tanpa keterangan & pencarian lebih akurat",
+    "Sistem In-App Update Checker otomatis via GitHub Pages"
+  ],
+  "publishedAt": "2026-12-21"
+}
