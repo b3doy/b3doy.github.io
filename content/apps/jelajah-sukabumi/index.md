@@ -1,24 +1,24 @@
 ---
 title: Jelajah Sukabumi
-date: 2026-12-20T18:00:08+0700
+date: 2026-12-21T11:29:37+0700
 draft: false
 summary: Jelajah Sukabumi adalah teman saku digital untuk menemukan pesona wisata,
   kuliner legendaris, dan karya UMKM terbaik di Kota maupun Kabupaten Sukabumi. Dilengkapi
   peta interaktif, katalog Pasar Lokal yang terhubung langsung ke WhatsApp & Instagram
   pelaku usaha, serta dukungan penyimpanan favorit offline, menjelajahi setiap sudut
   Sukabumi kini jadi lebih dekat dan mudah.
-version: 1.0.1
+version: 1.0.2
 platform: Android
-download_url: https://github.com/b3doy/b3doy.github.io/releases/download/app-jelajah-sukabumi-v1.0.1/jelajah-sukabumi.apk
-release_url: https://github.com/b3doy/b3doy.github.io/releases/tag/app-jelajah-sukabumi-v1.0.1
+download_url: https://github.com/b3doy/b3doy.github.io/releases/download/app-jelajah-sukabumi-v1.0.2/jelajah-sukabumi.apk
+release_url: https://github.com/b3doy/b3doy.github.io/releases/tag/app-jelajah-sukabumi-v1.0.2
 generated_by: site_publisher
 ---
 
 Jelajah Sukabumi adalah teman saku digital untuk menemukan pesona wisata, kuliner legendaris, dan karya UMKM terbaik di Kota maupun Kabupaten Sukabumi. Dilengkapi peta interaktif, katalog Pasar Lokal yang terhubung langsung ke WhatsApp &amp; Instagram pelaku usaha, serta dukungan penyimpanan favorit offline, menjelajahi setiap sudut Sukabumi kini jadi lebih dekat dan mudah.
 
-**Versi:** 1.0.1  
+**Versi:** 1.0.2  
 **Platform:** Android
 
-[Unduh jelajah-sukabumi.apk](https://github.com/b3doy/b3doy.github.io/releases/download/app-jelajah-sukabumi-v1.0.1/jelajah-sukabumi.apk)
+[Unduh jelajah-sukabumi.apk](https://github.com/b3doy/b3doy.github.io/releases/download/app-jelajah-sukabumi-v1.0.2/jelajah-sukabumi.apk)
 
-[Lihat semua rilis](https://github.com/b3doy/b3doy.github.io/releases/tag/app-jelajah-sukabumi-v1.0.1)
+[Lihat semua rilis](https://github.com/b3doy/b3doy.github.io/releases/tag/app-jelajah-sukabumi-v1.0.2)
