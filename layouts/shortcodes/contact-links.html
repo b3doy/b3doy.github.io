@@ -1,0 +1,12 @@
+{{- $links := .Page.Params.contactLinks -}}
+{{- if not $links -}}
+  {{- errorf "contact-links shortcode requires contactLinks in page front matter: %s" .Page.Path -}}
+{{- end -}}
+<nav class="contact-links" aria-label="Saluran kontak">
+  {{- range $links }}
+  <a class="contact-link" href="{{ .url | safeURL }}" aria-label="{{ .label }}" {{ if hasPrefix .url "https://" }}target="_blank" rel="noopener noreferrer"{{ end }}>
+    <span class="contact-link-icon" aria-hidden="true">{{ partial "svg.html" (dict "name" .icon) }}</span>
+    <span>{{ .label }}</span>
+  </a>
+  {{- end }}
+</nav>
