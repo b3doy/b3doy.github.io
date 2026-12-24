@@ -11,7 +11,7 @@ contactLinks:
   - label: Instagram @b3doy
     icon: instagram
     url: "https://www.instagram.com/b3doy/"
-  - label: WhatsApp 08815606564
+  - label: WhatsApp 08*******64
     icon: whatsapp
     url: "https://wa.me/628815606564"
   - label: Facebook Ruang Sunyi 79
